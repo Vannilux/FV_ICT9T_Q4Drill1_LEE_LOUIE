@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENEHIGE KOSUMZIONE</title>
+</head>
+<style>
+    body {
+        background-image: url(https://media1.tenor.com/m/2MWwMN5GDtoAAAAd/roblox.gif);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    #elec{
+        background: rgba(255, 255, 255, 0.9);
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      width: 500px;
+    }
+
+       .navbar {
+            background: linear-gradient(to right, #4facfe, #b4eff3);
+        }
+
+        .navbar .nav-link,
+        .navbar .navbar-brand {
+            color: white !important;
+        }
+
+
+
+</style>
+<body>
+
+   <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
+    <div class="container">
+        <div class="navbar-nav ms-auto">
+            <a class="nav-link" href="#">Home</a>
+            <a class="nav-link" href="#">Register</a>
+        </div>
+    </div>
+</nav>
+
+    <div id="elec">
+    <input type="text" class="form-control" id="kwh" placeholder="type here...">
+    <button class="btn btn-info" onclick="checkAge()">Check</button>
+    </div>
+
+    <script>
+        function checkAge(){
+            var kwh = document.getElementById("kwh").value;
+            let cat1 = "Lifeline Consumer"
+
+        if (isNaN(kwh) || kwh < 0){
+            alert("Please input a valid number.");
+        }
+        else if(kwh<=100){
+            alert(cat1 + "You have a discounted rate");
+        }
+
+        else if(kwh<=200){
+            alert(cat1 + "Normal Residential Rate");
+        }
+
+        else if(kwh<=300){
+            alert(cat1 + "Typical electricity usage");
+        }
+
+        else if(kwh<=400){
+            alert(cat1 + "Higher electricity usage");
+        }
+
+        else if(kwh<=500){
+            alert(cat1 + "Heavy electricity users");
+        }
+       
+        else{
+            alert("You think I can count that value? Fix yourself");
+        }
+    }
+    
+    </script>
+</body>
+</html>
